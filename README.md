@@ -1,26 +1,16 @@
-# User Registration via Sheety API
+# Flight Club Registration
 
-This simple Python script collects a user's first name, last name, and email via the console, validates their email, and stores the data in a Google Sheet using the Sheety API.
+This is a small Python script I wrote for my flight deals project. It asks for a user's first name, last name, and email in the terminal, asks them to type the email again to confirm it, and then saves the details to a Google Sheet through the Sheety API. Those registered users are the people who would get flight deal alerts.
 
-## 🔧 Features
+I practiced validating user input with a loop and sending a POST request with an authorization header. The bearer token is read from an environment variable, so it is not written in the code.
 
-- Console-based input for:
-  - First Name
-  - Last Name
-  - Email (with confirmation)
-- Validates email entries
-- Sends data to Google Sheets using Sheety API (with Bearer token authentication)
+## How to run it
 
-## 🛠️ Tech Stack
-
-- Python 3
-- Requests library
-- Sheety API
-- Google Sheets
-
-## 📦 Requirements
-
-Make sure you have the `requests` module:
-
-```bash
+```
 pip install requests
+python main.py
+```
+
+You need your own Sheety endpoint for your Google Sheet, and a `SHEETY_BEARER_TOKEN` environment variable if your Sheety project uses bearer authentication.
+
+Fuad Tafese — github.com/fuad-tafese-dev
